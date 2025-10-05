@@ -1,0 +1,50 @@
+body {
+  margin:0; font-family: "Poppins", sans-serif; background:#f4f5f6; color:#111;
+}
+.hn-header {
+  background:#fff; border-bottom:1px solid #ddd; position:sticky; top:0; z-index:100;
+}
+.hn-container { max-width:1200px; margin:0 auto; padding:16px; display:flex; align-items:center; justify-content:space-between; }
+.logo { font-size:1.8rem; font-weight:700; color:#000; }
+.hn-nav a { margin:0 12px; color:#555; text-decoration:none; font-weight:500; }
+.hn-nav a:hover { color:#000; }
+
+.hero { display:flex; align-items:center; justify-content:space-between; padding:40px 16px; gap:20px; }
+.hero-text h1 { font-size:2.4rem; margin:0; }
+.hero-text p { font-size:1.1rem; color:#666; margin:8px 0 16px; }
+.btn-primary { background:#00c853; color:#fff; padding:12px 24px; border:none; border-radius:8px; font-size:1rem; cursor:pointer; }
+.hero-img img { max-width:100%; border-radius:12px; box-shadow:0 10px 30px rgba(10,20,40,0.06); }
+
+.upcoming-drops { margin:40px 16px; }
+.upcoming-drops h2 { font-size:1.6rem; margin-bottom:16px; }
+.slider { display:flex; gap:16px; overflow-x:auto; padding-bottom:8px; }
+.card.upcoming { min-width:200px; background:#fff; border-radius:12px; padding:12px; position:relative; box-shadow:0 6px 18px rgba(10,10,20,0.04); }
+.card.upcoming .tag { position:absolute; top:12px; left:12px; background:#ff3b30; color:#fff; padding:4px 8px; border-radius:4px; font-size:0.85rem; }
+.card.upcoming h3 { margin:12px 0 0; font-size:1rem; color:#111; }
+
+.product-grid { margin:40px 16px; }
+.product-grid h2 { font-size:1.6rem; margin-bottom:16px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(220px,1fr)); gap:20px; }
+.grid .card {
+  background:#fff; border-radius:12px; padding:12px; position:relative;
+  display:flex; flex-direction:column; align-items:center; gap:12px; box-shadow:0 6px 18px rgba(10,10,20,0.04);
+}
+.grid .card img { width:100%; object-fit:cover; border-radius:8px; }
+.price-badge { position:absolute; top:12px; left:12px; background:#000; color:#fff; padding:6px 10px; border-radius:6px; font-weight:700; }
+.grid .card h3 { margin:0; font-size:1rem; text-align:center; color:#111; }
+.grid .card .btn-primary { margin-top:auto; width:100%; }
+
+.labubu-section { margin:40px 16px; }
+.labubu-section h2 { font-size:1.6rem; margin-bottom:16px; }
+
+.hn-footer {
+  background:#fff; padding:24px 16px; border-top:1px solid #ddd;
+  text-align:center; color:#666;
+}
+
+/* responsive */
+@media (max-width:800px){
+  .hero { flex-direction:column; text-align:left; padding:24px 12px; }
+  .hero-text h1{font-size:2rem;}
+  .grid .card img { height:200px; }
+}

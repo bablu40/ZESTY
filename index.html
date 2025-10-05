@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HypeNest — Hype Shoes & Labubu Toys</title>
+  <link rel="stylesheet" href="mock.css">
+</head>
+<body>
+  <header class="hn-header">
+    <div class="hn-container">
+      <div class="logo">HypeNest</div>
+      <nav class="hn-nav">
+        <a href="#shoes">Shoes</a>
+        <a href="#labubu">Labubu</a>
+        <a href="#upcoming">Upcoming</a>
+        <a href="#blind">Blind Boxes</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>HypeNest</h1>
+      <p>Exclusive Drops & Labubu Art Toys — India focused</p>
+      <button class="btn-primary" onclick="document.getElementById('shoes').scrollIntoView()">Shop Now</button>
+    </div>
+    <div class="hero-img">
+      <img src="assets/featured-sneaker.jpg" alt="Featured sneaker">
+    </div>
+  </section>
+
+  <section id="upcoming" class="upcoming-drops">
+    <h2>Upcoming Drops</h2>
+    <div class="slider">
+      <div class="card upcoming">
+        <img src="assets/upcoming1.jpg" alt="Jordan 1 Low Travis Fragment">
+        <div class="tag">Coming Soon</div>
+        <h3>Jordan 1 Low × Travis × Fragment</h3>
+      </div>
+      <div class="card upcoming">
+        <img src="assets/upcoming2.jpg" alt="Jordan 4 Retro">
+        <div class="tag">Coming Soon</div>
+        <h3>Jordan 4 Retro</h3>
+      </div>
+      <div class="card upcoming">
+        <img src="assets/upcoming3.jpg" alt="Yeezy Boost">
+        <div class="tag">Coming Soon</div>
+        <h3>Yeezy Boost Upcoming</h3>
+      </div>
+    </div>
+  </section>
+
+  <section id="shoes" class="product-grid">
+    <h2>Available Hype Shoes</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="assets/shoe1.jpg" alt="Air Jordan 1 High OG">
+        <div class="price-badge">₹ 35,000</div>
+        <h3>Air Jordan 1 High OG</h3>
+        <button class="btn-primary">Preorder</button>
+      </div>
+      <div class="card">
+        <img src="assets/shoe2.jpg" alt="Travis Scott SB Dunk">
+        <div class="price-badge">₹ 48,000</div>
+        <h3>Travis Scott SB Dunk</h3>
+        <button class="btn-primary">Buy Now</button>
+      </div>
+      <div class="card">
+        <img src="assets/shoe3.jpg" alt="Nike x Off-White">
+        <div class="price-badge">₹ 62,000</div>
+        <h3>Nike x Off-White</h3>
+        <button class="btn-primary">Notify Me</button>
+      </div>
+      <div class="card">
+        <img src="assets/shoe4.jpg" alt="Adidas Yeezy">
+        <div class="price-badge">₹ 28,000</div>
+        <h3>Adidas Yeezy</h3>
+        <button class="btn-primary">Preorder</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="labubu" class="labubu-section">
+    <h2>Labubu Toys</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="assets/labubu1.jpg" alt="Labubu Plush - Classic">
+        <div class="price-badge">₹ 1,299</div>
+        <h3>Labubu Plush - Classic</h3>
+        <button class="btn-primary">Buy</button>
+      </div>
+      <div class="card">
+        <img src="assets/labubu2.jpg" alt="Labubu Blind Box">
+        <div class="price-badge">₹ 499</div>
+        <h3>Labubu Blind Box</h3>
+        <button class="btn-primary">Buy</button>
+      </div>
+      <div class="card">
+        <img src="assets/labubu3.jpg" alt="Labubu Keychain">
+        <div class="price-badge">₹ 399</div>
+        <h3>Labubu Keychain</h3>
+        <button class="btn-primary">Buy</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="hn-footer">
+    <div class="hn-container">
+      <p>© 2025 HypeNest. All rights reserved. • Demo site — no payments linked</p>
+    </div>
+  </footer>
+
+  <script>
+    // Simple interactivity: alert on button (since no payment)
+    document.querySelectorAll('.btn-primary').forEach(b => {
+      b.addEventListener('click', () => alert('This is a demo site. Checkout is disabled.'))
+    })
+  </script>
+</body>
+</html>
